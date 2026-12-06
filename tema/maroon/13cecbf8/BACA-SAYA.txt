@@ -1,0 +1,3 @@
+Paket tema maroon untuk mode ringan.
+Upload folder ini ke repo GitHub PERSIS di lokasi: /tema/maroon/13cecbf8/
+Cukup sekali (tombol Publish mengupload ini otomatis). Jangan diubah/dihapus selama masih ada undangan yang memakainya.
