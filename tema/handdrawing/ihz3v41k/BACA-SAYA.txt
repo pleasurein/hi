@@ -1,0 +1,3 @@
+Paket tema handdrawing (versi ihz3v41k) untuk Pleasurein Studio.
+Upload folder "tema" ke akar repo GitHub. Lokasi akhirnya harus: /tema/handdrawing/ihz3v41k/
+Jangan diubah/dihapus selama masih ada undangan yang memakainya.

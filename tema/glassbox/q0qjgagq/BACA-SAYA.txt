@@ -1,0 +1,3 @@
+Paket tema glassbox (versi q0qjgagq) untuk Pleasurein Studio.
+Upload folder "tema" ke akar repo GitHub. Lokasi akhirnya harus: /tema/glassbox/q0qjgagq/
+Jangan diubah/dihapus selama masih ada undangan yang memakainya.

@@ -1,0 +1,3 @@
+Paket tema photobox (versi 18r886d1) untuk Pleasurein Studio.
+Upload folder "tema" ke akar repo GitHub. Lokasi akhirnya harus: /tema/photobox/18r886d1/
+Jangan diubah/dihapus selama masih ada undangan yang memakainya.
