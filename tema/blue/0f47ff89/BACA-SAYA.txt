@@ -1,4 +1,0 @@
-Paket tema blue (versi 0f47ff89) untuk Pleasurein Studio.
-Upload folder "tema" ke akar repo GitHub, sejajar dengan folder-folder undangan.
-Lokasi akhirnya harus: /tema/blue/0f47ff89/
-Cukup sekali. Jangan diubah/dihapus selama masih ada undangan yang memakainya.
