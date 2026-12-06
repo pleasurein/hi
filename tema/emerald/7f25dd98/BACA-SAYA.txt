@@ -1,0 +1,4 @@
+Paket tema emerald (versi 7f25dd98) untuk Pleasurein Studio.
+Upload folder "tema" ke akar repo GitHub, sejajar dengan folder-folder undangan.
+Lokasi akhirnya harus: /tema/emerald/7f25dd98/
+Cukup sekali. Jangan diubah/dihapus selama masih ada undangan yang memakainya.
