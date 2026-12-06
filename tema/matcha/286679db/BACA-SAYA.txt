@@ -1,0 +1,4 @@
+Paket tema matcha (versi 286679db) untuk Pleasurein Studio.
+Upload folder "tema" ke akar repo GitHub, sejajar dengan folder-folder undangan.
+Lokasi akhirnya harus: /tema/matcha/286679db/
+Jangan diubah/dihapus selama masih ada undangan yang memakainya.
