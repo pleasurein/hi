@@ -1,4 +1,0 @@
-Paket tema brown (versi 26bf5fd8) untuk Pleasurein Studio.
-Upload folder "tema" ke akar repo GitHub, sejajar dengan folder-folder undangan.
-Lokasi akhirnya harus: /tema/brown/26bf5fd8/
-Cukup sekali. Jangan diubah/dihapus selama masih ada undangan yang memakainya.
