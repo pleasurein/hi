@@ -1,4 +1,0 @@
-Paket tema emerald untuk mode ringan.
-Upload folder ini ke repo GitHub PERSIS di lokasi: /tema/emerald/v1/
-Cukup sekali. Jangan diubah/dihapus selama masih ada undangan yang memakainya.
-Kalau desain diperbarui, buat versi baru (mis. v2) di folder terpisah.
