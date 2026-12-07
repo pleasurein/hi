@@ -1,0 +1,4 @@
+Paket tema maroon (versi c426866f) untuk Pleasurein Studio.
+Upload folder "tema" ke akar repo GitHub, sejajar dengan folder-folder undangan.
+Lokasi akhirnya harus: /tema/maroon/c426866f/
+Jangan diubah/dihapus selama masih ada undangan yang memakainya.
