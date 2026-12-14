@@ -1,0 +1,4 @@
+Paket tema watercolor (versi cc313284) untuk Pleasurein Studio.
+Upload folder "tema" ke akar repo GitHub, sejajar dengan folder-folder undangan.
+Lokasi akhirnya harus: /tema/watercolor/cc313284/
+Jangan diubah/dihapus selama masih ada undangan yang memakainya.
