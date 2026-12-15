@@ -1,0 +1,4 @@
+Paket tema whimbw (versi b8b40948) untuk Pleasurein Studio.
+Upload folder "tema" ke akar repo GitHub, sejajar dengan folder-folder undangan.
+Lokasi akhirnya harus: /tema/whimbw/b8b40948/
+Jangan diubah/dihapus selama masih ada undangan yang memakainya.
