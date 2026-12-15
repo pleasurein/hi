@@ -1,0 +1,4 @@
+Paket tema jh (versi aaabee50) untuk Pleasurein Studio.
+Upload folder "tema" ke akar repo GitHub, sejajar dengan folder-folder undangan.
+Lokasi akhirnya harus: /tema/jh/aaabee50/
+Jangan diubah/dihapus selama masih ada undangan yang memakainya.

@@ -1,0 +1,4 @@
+Paket tema gf (versi b199776f) untuk Pleasurein Studio.
+Upload folder "tema" ke akar repo GitHub, sejajar dengan folder-folder undangan.
+Lokasi akhirnya harus: /tema/gf/b199776f/
+Jangan diubah/dihapus selama masih ada undangan yang memakainya.
