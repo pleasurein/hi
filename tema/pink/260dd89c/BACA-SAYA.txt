@@ -1,0 +1,4 @@
+Paket tema pink (versi 260dd89c) untuk Pleasurein Studio.
+Upload folder "tema" ke akar repo GitHub, sejajar dengan folder-folder undangan.
+Lokasi akhirnya harus: /tema/pink/260dd89c/
+Jangan diubah/dihapus selama masih ada undangan yang memakainya.
