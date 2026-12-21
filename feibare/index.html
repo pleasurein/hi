@@ -46,7 +46,32 @@ function scan(){var l=document.querySelectorAll('video,iframe');for(var i=0;i<l.
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',scan);else scan();
 new MutationObserver(function(){scan()}).observe(document.documentElement,{childList:true,subtree:true});
 })();
-</script><style id="nf">@font-face{font-family:'PiName';src:url(/tema/maroon/4354a8f3/fonts/nf-corm.woff2) format('woff2');size-adjust:108%;font-display:block}:root{--script:'PiName','Brush Script MT',cursive}.script,.cl-names,.cl-names span,.swash{font-family:'PiName','Brush Script MT',cursive!important;font-weight:400}</style></head><body class="locked">
+</script><style id="nf">@font-face{font-family:'PiName';src:url(/tema/maroon/4354a8f3/fonts/nf-corm.woff2) format('woff2');size-adjust:108%;font-display:block}:root{--script:'PiName','Brush Script MT',cursive}.script,.cl-names,.cl-names span,.swash{font-family:'PiName','Brush Script MT',cursive!important;font-weight:400}</style><style id="cover-hashtag">
+#cover .c-hashtag{
+  position:absolute;
+  z-index:4;
+  top:39%;
+  left:50%;
+  transform:translateX(-50%);
+  width:max-content;
+  max-width:90%;
+  color:#fff;
+  background:transparent;
+  border:0;
+  box-shadow:none;
+  padding:0;
+  margin:0;
+  font-family:Georgia,"Times New Roman",serif;
+  font-size:clamp(17px,4.6vw,25px);
+  font-weight:400;
+  line-height:1.2;
+  letter-spacing:.015em;
+  text-align:center;
+  white-space:nowrap;
+  text-shadow:0 1px 5px rgba(0,0,0,.28);
+  pointer-events:none;
+}
+</style></head><body class="locked">
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><filter id="goldF" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values=".258 .507 .098 0 0  .220 .433 .084 0 0  .154 .302 .059 0 0  0 0 0 1 0"/></filter></svg>
 
 <!-- ================= COVER ================= -->
@@ -58,6 +83,7 @@ new MutationObserver(function(){scan()}).observe(document.documentElement,{child
         <div class="getting" id="cvL2"></div>
         <div class="names-script" id="cvNames"></div>
       </div>
+      <div class="c-hashtag">#FEInallyBARE</div>
 
       <img class="c-flower f1" data-a="emerald2.png" alt="">
       <button id="openBtn" class="c-envelope" aria-label="Buka undangan">
