@@ -1,0 +1,4 @@
+Paket tema pw (versi d632ea0a) untuk Pleasurein Studio.
+Upload folder "tema" ke akar repo GitHub hi, sejajar dengan folder-folder undangan.
+Lokasi akhirnya harus: /tema/pw/d632ea0a/
+Jangan diubah/dihapus selama masih ada undangan yang memakainya.
