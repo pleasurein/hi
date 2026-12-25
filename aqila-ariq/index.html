@@ -1,13 +1,13 @@
 <!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <!--OG_START-->
 <title>The Wedding of Aqila &amp; Ariq</title>
-<meta name="description" content="Ahad, 24 January 2027">
+<meta name="description" content="Sunday, 24 January 2027">
 <meta name="theme-color" content="#6f8243">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="id_ID">
 <meta property="og:site_name" content="Aqila &amp; Ariq">
 <meta property="og:title" content="The Wedding of Aqila &amp; Ariq">
-<meta property="og:description" content="Ahad, 24 January 2027">
+<meta property="og:description" content="Sunday, 24 January 2027">
 <meta property="og:image" content="https://hi.pleasurein.my.id/aqila-ariq/og-cover.jpg">
 <meta property="og:image:secure_url" content="https://hi.pleasurein.my.id/aqila-ariq/og-cover.jpg">
 <meta property="og:image:type" content="image/jpeg">
@@ -17,7 +17,7 @@
 <meta property="og:url" content="https://hi.pleasurein.my.id/aqila-ariq/">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="The Wedding of Aqila &amp; Ariq">
-<meta name="twitter:description" content="Ahad, 24 January 2027">
+<meta name="twitter:description" content="Sunday, 24 January 2027">
 <meta name="twitter:image" content="https://hi.pleasurein.my.id/aqila-ariq/og-cover.jpg">
 <!--OG_END-->
 <link rel="stylesheet" href="/tema/matcha/b129beab/tema.css">
@@ -101,4 +101,27 @@ new MutationObserver(function(){scan()}).observe(document.documentElement,{child
 </script>
 <script>window.__TB="/tema/matcha/b129beab/";window.__ORDER_ID="AQILAARIQ";window.__M={"bismillah.png":"/tema/matcha/b129beab/img/bismillah.webp","butterfly.gif":"/tema/matcha/b129beab/img/butterfly.webp","emerald1.png":"/tema/matcha/b129beab/img/emerald1.webp","emerald2.png":"/tema/matcha/b129beab/img/emerald2.webp","emerald3.png":"/tema/matcha/b129beab/img/emerald3.webp","emerald5.png":"/tema/matcha/b129beab/img/emerald5.webp","envelope-open.png":"/tema/matcha/b129beab/img/envelope-open.webp","envelope.png":"/tema/matcha/b129beab/img/envelope.webp","gift.png":"/tema/matcha/b129beab/img/gift.webp","house.png":"/tema/matcha/b129beab/img/house.webp","seal.png":"/tema/matcha/b129beab/img/seal.webp","sprinkle.gif":"/tema/matcha/b129beab/img/sprinkle.gif","std.gif":"/tema/matcha/b129beab/img/std.gif","frame.png":"/tema/matcha/b129beab/img/frame.webp","pleasurein.png":"/tema/matcha/b129beab/img/pleasurein.webp","favicon.png":"/tema/matcha/b129beab/img/favicon.webp","bq.png":"/tema/matcha/b129beab/img/bq.webp","floorcol.png":"/tema/matcha/b129beab/img/floorcol.webp","floorR.png":"/tema/matcha/b129beab/img/floorR.webp"}</script>
 <script src="/tema/matcha/b129beab/tema.js"></script>
+<script id="weekday-ahad">
+(function(){
+  function replaceWeekday(root){
+    var walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);
+    var node;
+    while((node=walker.nextNode())){
+      if(/\bMinggu\b/.test(node.nodeValue)){
+        node.nodeValue=node.nodeValue.replace(/\bMinggu\b/g,'Ahad');
+      }
+    }
+  }
+  function apply(){
+    replaceWeekday(document.body);
+    document.querySelectorAll('meta[name="description"],meta[property="og:description"],meta[name="twitter:description"]').forEach(function(meta){
+      meta.content=meta.content.replace(/\bSunday\b/g,'Ahad');
+    });
+  }
+  if(document.readyState==='loading'){
+    document.addEventListener('DOMContentLoaded',apply);
+  }else{apply();}
+  new MutationObserver(function(){apply();}).observe(document.body,{childList:true,subtree:true,characterData:true});
+})();
+</script>
 </body></html>
